@@ -1,15 +1,15 @@
 :root {
-    --bg: #FFFFFF;
-    --bg-tinted: #F4F6FB;
-    --surface: #FFFFFF;
-    --navy: #0B193D;
-    --navy-light: #1A2E5C;
-    --ink: #0B193D;
-    --ink-muted: #4A5573;
-    --ink-subtle: #7B86A3;
-    --border: #E2E7F2;
+    --bg: #091430;
+    --bg-tinted: #0F1F47;
+    --surface: #132654;
+    --navy: #091430;
+    --navy-deep: #050C1F;
+    --ink: #FFFFFF;
+    --ink-muted: #C7D2EE;
+    --ink-subtle: #8EA2D1;
+    --border: rgba(255, 255, 255, 0.14);
     --accent: #FF1E7E;
-    --accent-hover: #D90F66;
+    --accent-hover: #FF4293;
     --green: #FF1E7E;
     --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-serif: 'Instrument Serif', Georgia, serif;
@@ -51,9 +51,9 @@ a {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(11, 25, 61, 0.96);
+    background: rgba(9, 20, 48, 0.94);
     backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid var(--border);
     color: #FFFFFF;
 }
 
@@ -208,16 +208,17 @@ a {
     display: inline-flex;
     align-items: center;
     padding: 13px 24px;
-    background: var(--ink);
-    color: var(--bg);
-    font-weight: 600;
+    background: #FFFFFF;
+    color: var(--navy);
+    font-weight: 700;
     font-size: 0.92rem;
     border-radius: 8px;
-    transition: background 0.2s, transform 0.15s;
+    transition: background 0.2s, color 0.2s, transform 0.15s;
 }
 
 .btn-primary:hover {
     background: var(--accent);
+    color: #FFFFFF;
     transform: translateY(-1px);
 }
 
@@ -225,17 +226,18 @@ a {
     display: inline-flex;
     align-items: center;
     padding: 13px 24px;
-    background: var(--surface);
-    color: var(--ink);
-    border: 1px solid var(--border);
+    background: transparent;
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.28);
     font-weight: 600;
     font-size: 0.92rem;
     border-radius: 8px;
-    transition: border-color 0.2s, transform 0.15s;
+    transition: border-color 0.2s, color 0.2s, transform 0.15s;
 }
 
 .btn-secondary:hover {
-    border-color: var(--ink);
+    border-color: var(--accent);
+    color: var(--accent);
     transform: translateY(-1px);
 }
 
@@ -483,8 +485,8 @@ a {
 
 /* ===== Contact ===== */
 .section-contact {
-    background: var(--ink);
-    color: var(--bg);
+    background: var(--navy-deep);
+    color: #FFFFFF;
     border-bottom: none;
 }
 
@@ -547,9 +549,9 @@ a {
 
 /* ===== Footer ===== */
 .site-footer {
-    background: var(--ink);
-    color: #8A8882;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background: var(--navy-deep);
+    color: var(--ink-subtle);
+    border-top: 1px solid var(--border);
     padding: 24px 0;
     font-size: 0.82rem;
     font-family: var(--font-mono);
